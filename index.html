@@ -69,7 +69,7 @@
     title.innerHTML = x;
     let anchors = document.querySelectorAll("a");
     anchors.forEach(e => {
-        e.href = "/"
+        e.href = ""
         e.onclick = function () {
             document.cookie = `title=${e.innerHTML}; `;
             document.cookie = `past=${title.innerHTML}; `;
